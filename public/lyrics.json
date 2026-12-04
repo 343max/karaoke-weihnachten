@@ -1,0 +1,1341 @@
+{
+  "title": "Weihnachten im Büro",
+  "artist": "Plankton",
+  "lines": [
+    {
+      "start": 10.38,
+      "end": 13.62,
+      "text": "Keiner im Büro, ich bin ganz allein",
+      "words": [
+        {
+          "text": "Keiner",
+          "start": 10.38,
+          "end": 11.22
+        },
+        {
+          "text": "im",
+          "start": 11.22,
+          "end": 11.58
+        },
+        {
+          "text": "Büro,",
+          "start": 11.58,
+          "end": 12.1
+        },
+        {
+          "text": "ich",
+          "start": 12.36,
+          "end": 12.52
+        },
+        {
+          "text": "bin",
+          "start": 12.52,
+          "end": 12.78
+        },
+        {
+          "text": "ganz",
+          "start": 12.78,
+          "end": 13.12
+        },
+        {
+          "text": "allein",
+          "start": 13.12,
+          "end": 13.62
+        }
+      ]
+    },
+    {
+      "start": 13.62,
+      "end": 17.82,
+      "text": "Sollte eigentlich schon um neun hier sein",
+      "words": [
+        {
+          "text": "Sollte",
+          "start": 13.62,
+          "end": 14.64
+        },
+        {
+          "text": "eigentlich",
+          "start": 14.64,
+          "end": 15.48
+        },
+        {
+          "text": "schon",
+          "start": 15.48,
+          "end": 16.22
+        },
+        {
+          "text": "um",
+          "start": 16.22,
+          "end": 16.82
+        },
+        {
+          "text": "neun",
+          "start": 16.82,
+          "end": 17.24
+        },
+        {
+          "text": "hier",
+          "start": 17.24,
+          "end": 17.46
+        },
+        {
+          "text": "sein",
+          "start": 17.46,
+          "end": 17.82
+        }
+      ]
+    },
+    {
+      "start": 17.82,
+      "end": 21.88,
+      "text": "Auch die Kaffeemaschine für mich ganz allein",
+      "words": [
+        {
+          "text": "Auch",
+          "start": 17.82,
+          "end": 18.74
+        },
+        {
+          "text": "die",
+          "start": 18.74,
+          "end": 18.94
+        },
+        {
+          "text": "Kaffeemaschine",
+          "start": 18.94,
+          "end": 20.4
+        },
+        {
+          "text": "für",
+          "start": 20.4,
+          "end": 20.72
+        },
+        {
+          "text": "mich",
+          "start": 20.72,
+          "end": 21.02
+        },
+        {
+          "text": "ganz",
+          "start": 21.02,
+          "end": 21.32
+        },
+        {
+          "text": "allein",
+          "start": 21.32,
+          "end": 21.88
+        }
+      ]
+    },
+    {
+      "start": 21.88,
+      "end": 26.1,
+      "text": "Für meinen Schiss danach gibt's keinen Zeitdruck",
+      "words": [
+        {
+          "text": "Für",
+          "start": 21.88,
+          "end": 22.62
+        },
+        {
+          "text": "meinen",
+          "start": 22.62,
+          "end": 23.1
+        },
+        {
+          "text": "Schiss",
+          "start": 23.1,
+          "end": 23.52
+        },
+        {
+          "text": "danach",
+          "start": 23.52,
+          "end": 23.86
+        },
+        {
+          "text": "gibt's",
+          "start": 23.86,
+          "end": 24.3
+        },
+        {
+          "text": "keinen",
+          "start": 24.3,
+          "end": 24.86
+        },
+        {
+          "text": "Zeitdruck",
+          "start": 24.86,
+          "end": 26.1
+        }
+      ]
+    },
+    {
+      "start": 28.2,
+      "end": 31.34,
+      "text": "Weihnachten im Büro, ho ho ho",
+      "words": [
+        {
+          "text": "Weihnachten",
+          "start": 28.2,
+          "end": 29.12
+        },
+        {
+          "text": "im",
+          "start": 29.12,
+          "end": 29.78
+        },
+        {
+          "text": "Büro,",
+          "start": 29.78,
+          "end": 30.58
+        },
+        {
+          "text": "ho",
+          "start": 30.58,
+          "end": 30.94
+        },
+        {
+          "text": "ho",
+          "start": 30.94,
+          "end": 30.96
+        },
+        {
+          "text": "ho",
+          "start": 30.96,
+          "end": 31.34
+        }
+      ]
+    },
+    {
+      "start": 31.34,
+      "end": 35.94,
+      "text": "Spar mir meine Urlaubstage für den Sommer in Bordeaux",
+      "words": [
+        {
+          "text": "Spar",
+          "start": 31.34,
+          "end": 32.16
+        },
+        {
+          "text": "mir",
+          "start": 32.16,
+          "end": 32.38
+        },
+        {
+          "text": "meine",
+          "start": 32.38,
+          "end": 32.9
+        },
+        {
+          "text": "Urlaubstage",
+          "start": 32.9,
+          "end": 33.88
+        },
+        {
+          "text": "für",
+          "start": 33.88,
+          "end": 34.18
+        },
+        {
+          "text": "den",
+          "start": 34.18,
+          "end": 34.48
+        },
+        {
+          "text": "Sommer",
+          "start": 34.48,
+          "end": 34.86
+        },
+        {
+          "text": "in",
+          "start": 34.86,
+          "end": 35.32
+        },
+        {
+          "text": "Bordeaux",
+          "start": 35.32,
+          "end": 35.94
+        }
+      ]
+    },
+    {
+      "start": 35.94,
+      "end": 39.98,
+      "text": "Habe Weihnachten im Büro, ho ho ho",
+      "words": [
+        {
+          "text": "Habe",
+          "start": 35.94,
+          "end": 36.48
+        },
+        {
+          "text": "Weihnachten",
+          "start": 36.48,
+          "end": 37.76
+        },
+        {
+          "text": "im",
+          "start": 37.76,
+          "end": 38.44
+        },
+        {
+          "text": "Büro,",
+          "start": 38.44,
+          "end": 38.92
+        },
+        {
+          "text": "ho",
+          "start": 38.96,
+          "end": 39.1
+        },
+        {
+          "text": "ho",
+          "start": 39.1,
+          "end": 39.32
+        },
+        {
+          "text": "ho",
+          "start": 39.32,
+          "end": 39.98
+        }
+      ]
+    },
+    {
+      "start": 39.98,
+      "end": 43.76,
+      "text": "Keiner fragt mich was in meiner Thermoskanne ist",
+      "words": [
+        {
+          "text": "Keiner",
+          "start": 39.98,
+          "end": 40.66
+        },
+        {
+          "text": "fragt",
+          "start": 40.66,
+          "end": 41.14
+        },
+        {
+          "text": "mich",
+          "start": 41.14,
+          "end": 41.26
+        },
+        {
+          "text": "was",
+          "start": 41.26,
+          "end": 41.52
+        },
+        {
+          "text": "in",
+          "start": 41.52,
+          "end": 41.72
+        },
+        {
+          "text": "meiner",
+          "start": 41.72,
+          "end": 42.18
+        },
+        {
+          "text": "Thermoskanne",
+          "start": 42.18,
+          "end": 43.28
+        },
+        {
+          "text": "ist",
+          "start": 43.28,
+          "end": 43.76
+        }
+      ]
+    },
+    {
+      "start": 43.76,
+      "end": 45.42,
+      "text": "Es schmeckt zimtig",
+      "words": [
+        {
+          "text": "Es",
+          "start": 43.76,
+          "end": 44.54
+        },
+        {
+          "text": "schmeckt",
+          "start": 44.54,
+          "end": 44.86
+        },
+        {
+          "text": "zimtig",
+          "start": 44.86,
+          "end": 45.42
+        }
+      ]
+    },
+    {
+      "start": 46.1,
+      "end": 50.6,
+      "text": "Packe leere Batterien in die Maus vom blöden Posten",
+      "words": [
+        {
+          "text": "Packe",
+          "start": 46.1,
+          "end": 46.94
+        },
+        {
+          "text": "leere",
+          "start": 46.94,
+          "end": 47.38
+        },
+        {
+          "text": "Batterien",
+          "start": 47.38,
+          "end": 48.4
+        },
+        {
+          "text": "in",
+          "start": 48.4,
+          "end": 48.72
+        },
+        {
+          "text": "die",
+          "start": 48.72,
+          "end": 48.92
+        },
+        {
+          "text": "Maus",
+          "start": 48.92,
+          "end": 49.4
+        },
+        {
+          "text": "vom",
+          "start": 49.4,
+          "end": 49.62
+        },
+        {
+          "text": "blöden",
+          "start": 49.62,
+          "end": 50.04
+        },
+        {
+          "text": "Posten",
+          "start": 50.04,
+          "end": 50.6
+        }
+      ]
+    },
+    {
+      "start": 50.6,
+      "end": 52.74,
+      "text": "Leg die Maus vom blöden Posten",
+      "words": [
+        {
+          "text": "Leg",
+          "start": 50.6,
+          "end": 50.8
+        },
+        {
+          "text": "die",
+          "start": 50.8,
+          "end": 51.0
+        },
+        {
+          "text": "Maus",
+          "start": 51.0,
+          "end": 51.4
+        },
+        {
+          "text": "vom",
+          "start": 51.4,
+          "end": 51.62
+        },
+        {
+          "text": "blöden",
+          "start": 51.62,
+          "end": 52.12
+        },
+        {
+          "text": "Posten",
+          "start": 52.12,
+          "end": 52.74
+        }
+      ]
+    },
+    {
+      "start": 52.74,
+      "end": 54.6,
+      "text": "in die Schublade von Peter",
+      "words": [
+        {
+          "text": "in",
+          "start": 52.74,
+          "end": 52.9
+        },
+        {
+          "text": "die",
+          "start": 52.9,
+          "end": 53.08
+        },
+        {
+          "text": "Schublade",
+          "start": 53.08,
+          "end": 53.74
+        },
+        {
+          "text": "von",
+          "start": 53.74,
+          "end": 54.14
+        },
+        {
+          "text": "Peter",
+          "start": 54.14,
+          "end": 54.6
+        }
+      ]
+    },
+    {
+      "start": 54.6,
+      "end": 56.6,
+      "text": "Und die Schublade vom Peter",
+      "words": [
+        {
+          "text": "Und",
+          "start": 54.6,
+          "end": 54.92
+        },
+        {
+          "text": "die",
+          "start": 54.92,
+          "end": 55.16
+        },
+        {
+          "text": "Schublade",
+          "start": 55.16,
+          "end": 55.82
+        },
+        {
+          "text": "vom",
+          "start": 55.82,
+          "end": 56.14
+        },
+        {
+          "text": "Peter",
+          "start": 56.14,
+          "end": 56.6
+        }
+      ]
+    },
+    {
+      "start": 56.6,
+      "end": 58.72,
+      "text": "schieb ich weg fünf Kilometer",
+      "words": [
+        {
+          "text": "schieb",
+          "start": 56.6,
+          "end": 57.02
+        },
+        {
+          "text": "ich",
+          "start": 57.02,
+          "end": 57.18
+        },
+        {
+          "text": "weg",
+          "start": 57.18,
+          "end": 57.52
+        },
+        {
+          "text": "fünf",
+          "start": 57.52,
+          "end": 57.9
+        },
+        {
+          "text": "Kilometer",
+          "start": 57.9,
+          "end": 58.72
+        }
+      ]
+    },
+    {
+      "start": 58.72,
+      "end": 60.86,
+      "text": "Pack auf Detlef seinen Rechner",
+      "words": [
+        {
+          "text": "Pack",
+          "start": 58.72,
+          "end": 59.1
+        },
+        {
+          "text": "auf",
+          "start": 59.1,
+          "end": 59.4
+        },
+        {
+          "text": "Detlef",
+          "start": 59.4,
+          "end": 59.88
+        },
+        {
+          "text": "seinen",
+          "start": 59.88,
+          "end": 60.28
+        },
+        {
+          "text": "Rechner",
+          "start": 60.28,
+          "end": 60.86
+        }
+      ]
+    },
+    {
+      "start": 60.86,
+      "end": 63.84,
+      "text": "eine Batch-Datei in den Autostart",
+      "words": [
+        {
+          "text": "eine",
+          "start": 60.86,
+          "end": 61.32
+        },
+        {
+          "text": "Batch-Datei",
+          "start": 61.32,
+          "end": 62.28
+        },
+        {
+          "text": "in",
+          "start": 62.28,
+          "end": 62.68
+        },
+        {
+          "text": "den",
+          "start": 62.68,
+          "end": 62.92
+        },
+        {
+          "text": "Autostart",
+          "start": 62.92,
+          "end": 63.84
+        }
+      ]
+    },
+    {
+      "start": 63.84,
+      "end": 65.6,
+      "text": "Nenne sie lol.bat",
+      "words": [
+        {
+          "text": "Nenne",
+          "start": 63.84,
+          "end": 64.22
+        },
+        {
+          "text": "sie",
+          "start": 64.22,
+          "end": 64.42
+        },
+        {
+          "text": "lol.bat",
+          "start": 64.42,
+          "end": 65.6
+        }
+      ]
+    },
+    {
+      "start": 66.12,
+      "end": 68.48,
+      "text": "Schreib in die Batch-Datei",
+      "words": [
+        {
+          "text": "Schreib",
+          "start": 66.12,
+          "end": 66.92
+        },
+        {
+          "text": "in",
+          "start": 66.92,
+          "end": 67.32
+        },
+        {
+          "text": "die",
+          "start": 67.32,
+          "end": 67.54
+        },
+        {
+          "text": "Batch-Datei",
+          "start": 67.54,
+          "end": 68.48
+        }
+      ]
+    },
+    {
+      "start": 68.48,
+      "end": 69.78,
+      "text": "Starte lol.bat",
+      "words": [
+        {
+          "text": "Starte",
+          "start": 68.48,
+          "end": 69.22
+        },
+        {
+          "text": "lol.bat",
+          "start": 69.22,
+          "end": 69.78
+        }
+      ]
+    },
+    {
+      "start": 70.34,
+      "end": 71.9,
+      "text": "Weg mit Detlef",
+      "words": [
+        {
+          "text": "Weg",
+          "start": 70.34,
+          "end": 70.98
+        },
+        {
+          "text": "mit",
+          "start": 70.98,
+          "end": 71.24
+        },
+        {
+          "text": "Detlef",
+          "start": 71.24,
+          "end": 71.9
+        }
+      ]
+    },
+    {
+      "start": 78.52,
+      "end": 80.2,
+      "text": "Ja darf ich, kann ich nicht leiden",
+      "words": [
+        {
+          "text": "Ja",
+          "start": 78.52,
+          "end": 78.96
+        },
+        {
+          "text": "darf",
+          "start": 78.96,
+          "end": 79.16
+        },
+        {
+          "text": "ich,",
+          "start": 79.16,
+          "end": 79.28
+        },
+        {
+          "text": "kann",
+          "start": 79.34,
+          "end": 79.48
+        },
+        {
+          "text": "ich",
+          "start": 79.48,
+          "end": 79.64
+        },
+        {
+          "text": "nicht",
+          "start": 79.64,
+          "end": 79.8
+        },
+        {
+          "text": "leiden",
+          "start": 79.8,
+          "end": 80.2
+        }
+      ]
+    },
+    {
+      "start": 81.54,
+      "end": 84.62,
+      "text": "Weihnachten im Büro, ho ho ho",
+      "words": [
+        {
+          "text": "Weihnachten",
+          "start": 81.54,
+          "end": 82.18
+        },
+        {
+          "text": "im",
+          "start": 82.18,
+          "end": 82.82
+        },
+        {
+          "text": "Büro,",
+          "start": 82.82,
+          "end": 83.72
+        },
+        {
+          "text": "ho",
+          "start": 83.74,
+          "end": 83.9
+        },
+        {
+          "text": "ho",
+          "start": 83.9,
+          "end": 84.1
+        },
+        {
+          "text": "ho",
+          "start": 84.1,
+          "end": 84.62
+        }
+      ]
+    },
+    {
+      "start": 84.62,
+      "end": 88.46,
+      "text": "Spar mir meine Urlaubstage für 'ne Tatort-Tour",
+      "words": [
+        {
+          "text": "Spar",
+          "start": 84.62,
+          "end": 85.24
+        },
+        {
+          "text": "mir",
+          "start": 85.24,
+          "end": 85.44
+        },
+        {
+          "text": "meine",
+          "start": 85.44,
+          "end": 85.98
+        },
+        {
+          "text": "Urlaubstage",
+          "start": 85.98,
+          "end": 86.96
+        },
+        {
+          "text": "für",
+          "start": 86.96,
+          "end": 87.24
+        },
+        {
+          "text": "'ne",
+          "start": 87.24,
+          "end": 87.44
+        },
+        {
+          "text": "Tatort-Tour",
+          "start": 87.44,
+          "end": 88.46
+        }
+      ]
+    },
+    {
+      "start": 88.46,
+      "end": 93.1,
+      "text": "Habe Weihnachten im Büro, ho ho ho",
+      "words": [
+        {
+          "text": "Habe",
+          "start": 88.46,
+          "end": 89.58
+        },
+        {
+          "text": "Weihnachten",
+          "start": 89.58,
+          "end": 90.82
+        },
+        {
+          "text": "im",
+          "start": 90.82,
+          "end": 91.52
+        },
+        {
+          "text": "Büro,",
+          "start": 91.52,
+          "end": 92.02
+        },
+        {
+          "text": "ho",
+          "start": 92.02,
+          "end": 92.24
+        },
+        {
+          "text": "ho",
+          "start": 92.24,
+          "end": 92.52
+        },
+        {
+          "text": "ho",
+          "start": 92.52,
+          "end": 93.1
+        }
+      ]
+    },
+    {
+      "start": 93.1,
+      "end": 97.12,
+      "text": "Und die Kekse auf dem Tisch sind nicht gut für die Figur,",
+      "words": [
+        {
+          "text": "Und",
+          "start": 93.1,
+          "end": 93.5
+        },
+        {
+          "text": "die",
+          "start": 93.5,
+          "end": 93.76
+        },
+        {
+          "text": "Kekse",
+          "start": 93.76,
+          "end": 94.3
+        },
+        {
+          "text": "auf",
+          "start": 94.3,
+          "end": 94.62
+        },
+        {
+          "text": "dem",
+          "start": 94.62,
+          "end": 94.76
+        },
+        {
+          "text": "Tisch",
+          "start": 94.76,
+          "end": 95.22
+        },
+        {
+          "text": "sind",
+          "start": 95.22,
+          "end": 95.56
+        },
+        {
+          "text": "nicht",
+          "start": 95.56,
+          "end": 95.86
+        },
+        {
+          "text": "gut",
+          "start": 95.86,
+          "end": 96.18
+        },
+        {
+          "text": "für",
+          "start": 96.18,
+          "end": 96.4
+        },
+        {
+          "text": "die",
+          "start": 96.4,
+          "end": 96.58
+        },
+        {
+          "text": "Figur,",
+          "start": 96.58,
+          "end": 97.12
+        }
+      ]
+    },
+    {
+      "start": 97.14,
+      "end": 98.6,
+      "text": "aber eigentlich auch Lachs",
+      "words": [
+        {
+          "text": "aber",
+          "start": 97.14,
+          "end": 97.58
+        },
+        {
+          "text": "eigentlich",
+          "start": 97.58,
+          "end": 97.88
+        },
+        {
+          "text": "auch",
+          "start": 97.88,
+          "end": 98.1
+        },
+        {
+          "text": "Lachs",
+          "start": 98.1,
+          "end": 98.6
+        }
+      ]
+    },
+    {
+      "start": 98.6,
+      "end": 101.94,
+      "text": "Weihnachten im Büro, ho ho ho",
+      "words": [
+        {
+          "text": "Weihnachten",
+          "start": 98.6,
+          "end": 99.58
+        },
+        {
+          "text": "im",
+          "start": 99.58,
+          "end": 100.42
+        },
+        {
+          "text": "Büro,",
+          "start": 100.42,
+          "end": 101.34
+        },
+        {
+          "text": "ho",
+          "start": 101.34,
+          "end": 101.34
+        },
+        {
+          "text": "ho",
+          "start": 101.34,
+          "end": 101.6
+        },
+        {
+          "text": "ho",
+          "start": 101.6,
+          "end": 101.94
+        }
+      ]
+    },
+    {
+      "start": 102.38,
+      "end": 106.66,
+      "text": "Selbst der Hausmeister ist heute froh, ho ho ho",
+      "words": [
+        {
+          "text": "Selbst",
+          "start": 102.38,
+          "end": 102.86
+        },
+        {
+          "text": "der",
+          "start": 102.86,
+          "end": 103.1
+        },
+        {
+          "text": "Hausmeister",
+          "start": 103.1,
+          "end": 103.94
+        },
+        {
+          "text": "ist",
+          "start": 103.94,
+          "end": 104.46
+        },
+        {
+          "text": "heute",
+          "start": 104.46,
+          "end": 105.02
+        },
+        {
+          "text": "froh,",
+          "start": 105.02,
+          "end": 105.54
+        },
+        {
+          "text": "ho",
+          "start": 105.54,
+          "end": 105.7
+        },
+        {
+          "text": "ho",
+          "start": 105.7,
+          "end": 105.92
+        },
+        {
+          "text": "ho",
+          "start": 105.92,
+          "end": 106.66
+        }
+      ]
+    },
+    {
+      "start": 106.66,
+      "end": 110.78,
+      "text": "Habe Weihnachten im Büro, ho ho ho",
+      "words": [
+        {
+          "text": "Habe",
+          "start": 106.66,
+          "end": 107.2
+        },
+        {
+          "text": "Weihnachten",
+          "start": 107.2,
+          "end": 108.38
+        },
+        {
+          "text": "im",
+          "start": 108.38,
+          "end": 109.04
+        },
+        {
+          "text": "Büro,",
+          "start": 109.04,
+          "end": 109.68
+        },
+        {
+          "text": "ho",
+          "start": 109.68,
+          "end": 109.84
+        },
+        {
+          "text": "ho",
+          "start": 109.84,
+          "end": 110.2
+        },
+        {
+          "text": "ho",
+          "start": 110.2,
+          "end": 110.78
+        }
+      ]
+    },
+    {
+      "start": 110.78,
+      "end": 112.9,
+      "text": "Weil zu Hause Onkel Hartmut",
+      "words": [
+        {
+          "text": "Weil",
+          "start": 110.78,
+          "end": 111.12
+        },
+        {
+          "text": "zu",
+          "start": 111.12,
+          "end": 111.36
+        },
+        {
+          "text": "Hause",
+          "start": 111.36,
+          "end": 111.76
+        },
+        {
+          "text": "Onkel",
+          "start": 111.76,
+          "end": 112.26
+        },
+        {
+          "text": "Hartmut",
+          "start": 112.26,
+          "end": 112.9
+        }
+      ]
+    },
+    {
+      "start": 112.9,
+      "end": 115.08,
+      "text": "zu Besuch ist und so viel labert",
+      "words": [
+        {
+          "text": "zu",
+          "start": 112.9,
+          "end": 113.16
+        },
+        {
+          "text": "Besuch",
+          "start": 113.16,
+          "end": 113.37
+        },
+        {
+          "text": "ist",
+          "start": 113.37,
+          "end": 113.57
+        },
+        {
+          "text": "und",
+          "start": 113.57,
+          "end": 113.78
+        },
+        {
+          "text": "so",
+          "start": 113.78,
+          "end": 114.02
+        },
+        {
+          "text": "viel",
+          "start": 114.02,
+          "end": 114.44
+        },
+        {
+          "text": "labert",
+          "start": 114.44,
+          "end": 115.08
+        }
+      ]
+    },
+    {
+      "start": 115.08,
+      "end": 116.76,
+      "text": "Über weirde Zeiten, weißt du",
+      "words": [
+        {
+          "text": "Über",
+          "start": 115.08,
+          "end": 115.54
+        },
+        {
+          "text": "weirde",
+          "start": 115.54,
+          "end": 115.94
+        },
+        {
+          "text": "Zeiten,",
+          "start": 115.94,
+          "end": 116.24
+        },
+        {
+          "text": "weißt",
+          "start": 116.38,
+          "end": 116.62
+        },
+        {
+          "text": "du",
+          "start": 116.62,
+          "end": 116.76
+        }
+      ]
+    },
+    {
+      "start": 116.76,
+      "end": 128.5,
+      "text": "Weihnachten im Büro, ho ho ho ho",
+      "words": [
+        {
+          "text": "Weihnachten",
+          "start": 116.76,
+          "end": 117.9
+        },
+        {
+          "text": "im",
+          "start": 117.9,
+          "end": 118.68
+        },
+        {
+          "text": "Büro,",
+          "start": 118.68,
+          "end": 119.64
+        },
+        {
+          "text": "ho",
+          "start": 119.64,
+          "end": 119.98
+        },
+        {
+          "text": "ho",
+          "start": 119.98,
+          "end": 120.08
+        },
+        {
+          "text": "ho",
+          "start": 120.08,
+          "end": 128.46
+        },
+        {
+          "text": "ho",
+          "start": 128.46,
+          "end": 128.5
+        }
+      ]
+    },
+    {
+      "start": 128.5,
+      "end": 132.74,
+      "text": "Selbst der Hausmeister ist heute froh, ho ho ho",
+      "words": [
+        {
+          "text": "Selbst",
+          "start": 128.5,
+          "end": 129.26
+        },
+        {
+          "text": "der",
+          "start": 129.26,
+          "end": 129.5
+        },
+        {
+          "text": "Hausmeister",
+          "start": 129.5,
+          "end": 130.26
+        },
+        {
+          "text": "ist",
+          "start": 130.26,
+          "end": 130.84
+        },
+        {
+          "text": "heute",
+          "start": 130.84,
+          "end": 131.4
+        },
+        {
+          "text": "froh,",
+          "start": 131.4,
+          "end": 131.92
+        },
+        {
+          "text": "ho",
+          "start": 131.92,
+          "end": 131.92
+        },
+        {
+          "text": "ho",
+          "start": 131.92,
+          "end": 132.16
+        },
+        {
+          "text": "ho",
+          "start": 132.16,
+          "end": 132.74
+        }
+      ]
+    },
+    {
+      "start": 132.74,
+      "end": 136.92,
+      "text": "Habe Weihnachten im Büro, ho ho ho",
+      "words": [
+        {
+          "text": "Habe",
+          "start": 132.74,
+          "end": 133.58
+        },
+        {
+          "text": "Weihnachten",
+          "start": 133.58,
+          "end": 134.74
+        },
+        {
+          "text": "im",
+          "start": 134.74,
+          "end": 135.48
+        },
+        {
+          "text": "Büro,",
+          "start": 135.48,
+          "end": 136.04
+        },
+        {
+          "text": "ho",
+          "start": 136.04,
+          "end": 136.14
+        },
+        {
+          "text": "ho",
+          "start": 136.14,
+          "end": 136.34
+        },
+        {
+          "text": "ho",
+          "start": 136.34,
+          "end": 136.92
+        }
+      ]
+    }
+  ]
+}
