@@ -237,22 +237,31 @@ export default function App() {
         </div>
 
         <div className="crossfade">
-          <div className="crossfade__labels">
+          <div className="crossfade__labels" aria-hidden="true">
             <span>Instrumental</span>
-            <span>Mit Gesang</span>
+            <span className="crossfade__centre">Mix</span>
+            <span>Gesang</span>
           </div>
-          <input
-            className="range range--mix"
-            type="range"
-            min={0}
-            max={1}
-            step={0.01}
-            value={karaoke.mix}
-            style={{ '--fill': `${karaoke.mix * 100}%` } as CSSProperties}
-            onChange={(event) => karaoke.setMix(Number(event.target.value))}
-            disabled={!ready}
-            aria-label="Crossfader: Instrumental bis Gesang"
-          />
+          <div className="crossfade__slider">
+            <input
+              className="range range--mix"
+              type="range"
+              min={0}
+              max={1}
+              step={0.01}
+              value={karaoke.mix}
+              style={{ '--fill': `${karaoke.mix * 100}%` } as CSSProperties}
+              onChange={(event) => {
+                const raw = Number(event.target.value)
+                // Soft detent: land exactly on the 50/50 mix without fighting the drag.
+                const snapped = Math.abs(raw - 0.5) < 0.04 ? 0.5 : raw
+                karaoke.setMix(snapped)
+              }}
+              disabled={!ready}
+              aria-label="Crossfader: Instrumental, Mix oder Gesang"
+            />
+            <span className="crossfade__tick" aria-hidden="true" />
+          </div>
         </div>
       </footer>
 

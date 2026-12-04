@@ -2,7 +2,9 @@
 
 Mobiler Karaoke-Player für **Weihnachten im Büro** von Plankton.
 
-- Zwei Stems (Instrumental + Gesang), per Crossfader mischbar
+**Live:** https://343max.github.io/karaoke-weihnachten/
+
+- Zwei Stems (Instrumental + Gesang), Crossfader mit drei Rastpunkten: Instrumental / Mix / Gesang
 - Songtext läuft synchron mit, Wort für Wort hervorgehoben
 - Play/Pause, Scrubber, 15 Sekunden zurück, von vorne starten
 - Festliches Theme, Schnee, `prefers-reduced-motion` respektiert
@@ -44,7 +46,9 @@ assets/transcription/      Whisper-Rohtranskript
 Beide Stems werden mit demselben `AudioContext`-Takt gestartet und laufen
 sample-genau synchron. Der Fader regelt zwei `GainNode`s mit einer
 Equal-Power-Kurve (`sin`/`cos`), damit die Lautstärke in der Mitte nicht
-einbricht. Links = nur Instrumental (Karaoke), rechts = Original mit Gesang.
+einbricht. Die Mitte hat einen weichen Rastpunkt (±0,04), damit sich
+„Mix“ (50/50) exakt treffen lässt: links nur Instrumental (Karaoke), rechts
+das Original mit Gesang.
 
 ### Songtext
 

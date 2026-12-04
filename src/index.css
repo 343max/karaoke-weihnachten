@@ -399,10 +399,32 @@ body::after {
 .crossfade__labels {
   display: flex;
   justify-content: space-between;
+  align-items: baseline;
   font-size: 0.6rem;
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--muted);
+}
+
+.crossfade__centre {
+  color: rgba(231, 194, 125, 0.72);
+  letter-spacing: 0.22em;
+}
+
+.crossfade__slider {
+  position: relative;
+}
+
+.crossfade__tick {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 1px;
+  height: 11px;
+  transform: translate(-50%, -50%);
+  background: rgba(231, 194, 125, 0.45);
+  border-radius: 1px;
+  pointer-events: none;
 }
 
 /* ---------- loading ---------- */
