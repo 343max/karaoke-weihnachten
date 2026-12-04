@@ -12,6 +12,20 @@ const TRACKS: Record<Stem, string> = {
 /** Small lead-in so both stems start on the same audio clock tick. */
 const START_LEAD = 0.06
 const MASTER_LEVEL = 0.9
+const MIX_STORAGE_KEY = 'karaoke:crossfader'
+
+function readStoredMix(): number {
+  if (typeof window === 'undefined') return 0
+  try {
+    const raw = window.localStorage.getItem(MIX_STORAGE_KEY)
+    if (raw == null) return 0
+    const value = Number(raw)
+    if (!Number.isFinite(value)) return 0
+    return Math.min(Math.max(value, 0), 1)
+  } catch {
+    return 0
+  }
+}
 
 export type KaraokeStatus = 'idle' | 'loading' | 'ready' | 'error'
 
@@ -35,7 +49,7 @@ export function useKaraoke() {
   const [playing, setPlaying] = useState(false)
   const [position, setPosition] = useState(0)
   const [duration, setDuration] = useState(0)
-  const [mix, setMix] = useState(0)
+  const [mix, setMix] = useState(readStoredMix)
 
   const applyMix = useCallback((value: number) => {
     const ctx = ctxRef.current
@@ -51,6 +65,11 @@ export function useKaraoke() {
   useEffect(() => {
     mixRef.current = mix
     applyMix(mix)
+    try {
+      window.localStorage.setItem(MIX_STORAGE_KEY, String(mix))
+    } catch {
+      /* private mode / storage disabled — the fader still works */
+    }
   }, [mix, applyMix])
 
   useEffect(() => {
