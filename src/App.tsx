@@ -53,6 +53,18 @@ function RestartIcon() {
   )
 }
 
+function YouTubeIcon() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true" className="source-link__icon">
+      <path
+        d="M21.6 7.2a2.6 2.6 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.6 2.6 0 0 0 2.4 7.2 27 27 0 0 0 2 12a27 27 0 0 0 .4 4.8 2.6 2.6 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.8A27 27 0 0 0 22 12a27 27 0 0 0-.4-4.8Z"
+        fill="currentColor"
+      />
+      <path d="M10 15V9l5.2 3-5.2 3Z" fill="#0b1f16" />
+    </svg>
+  )
+}
+
 type LyricsPaneProps = {
   lines: Line[]
   active: number
@@ -273,6 +285,16 @@ export default function App() {
           </div>
         </div>
       )}
+
+      <a
+        className="source-link"
+        href="https://www.youtube.com/watch?v=zbnXcsfcEgI"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <YouTubeIcon />
+        Original auf YouTube
+      </a>
     </div>
   )
 }
